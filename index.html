@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E.V Bookkeeping Services | UK Sole Traders &amp; Limited Companies</title>
+    <link rel="icon" type="image/png" sizes="96x96" href="Images/favicon.png">
+    <meta name="description" content="Compare E.V bookkeeping packages for UK sole traders and limited companies. Get help with Xero, bank reconciliation, VAT returns and year-end accounts.">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "E.V Bookkeeping Services",
+        "email": "info@evbookkeeping.co.uk",
+        "logo": "Images/Logo.png",
+        "areaServed": "United Kingdom",
+        "description": "Bookkeeping for UK sole traders and limited companies, including bank reconciliation, profit tracking and year-end preparation."
+    }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Comfortaa:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="tooplate-mochi-space.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo has-img">
+                <div class="logo-blob"></div>
+                <img src="Images/Logo.png" alt="EV Logo" class="logo-img">
+                <span class="logo-text">Bookkeeping Services</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#process">How We Work</a></li>
+                <li><a href="#clients">Sample report</a></li>
+                <li><a href="#packages">Packages</a></li>
+            </ul>
+            <a href="#contact" class="nav-cta">Get a quote</a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu" aria-controls="mobileMenu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileOverlay"></div>
+
+    <!-- Mobile Menu Panel -->
+    <div class="mobile-menu" id="mobileMenu" inert>
+        <ul class="mobile-menu-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#process">How We Work</a></li>
+            <li><a href="#clients">Sample report</a></li>
+            <li><a href="#packages">Packages</a></li>
+        </ul>
+        <a href="#contact" class="mobile-menu-cta">Get a quote</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <span class="sparkle">✨</span>
+                    ICB Level 3 qualified · UK bookkeeping
+                </div>
+                <h1>Accurate books. <span>Peace of mind.</span></h1>
+                <p>From VAT returns to year-end accounts, E.V Bookkeeping Services takes care of the numbers so you can focus on running your business.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        Get started <span aria-hidden="true">→</span>
+                    </a>
+                    <a href="#services" class="btn btn-secondary">
+                        Our services
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="phone-stage">
+                    <!-- Professional Mascot -->
+                    <div class="mochi mochi-main" aria-hidden="true">
+                        <div class="mochi-body">
+                            <div class="mochi-face">
+                                <div class="mochi-eye"></div>
+                                <div class="mochi-eye"></div>
+                            </div>
+                            <div class="mochi-blush left"></div>
+                            <div class="mochi-blush right"></div>
+                            <div class="mochi-mouth"></div>
+                        </div>
+                    </div>
+
+                    <div class="phone-mockup" role="group" aria-label="Interactive bookkeeping demo">
+                        <div class="phone-status">
+                            <time></time>
+                            <button id="clockToggle" title="Switch to 24-hour time">24h</button>
+                        </div>
+                        <div id="phoneGreeting">Hello!</div>
+                        <div class="demo-label">Interactive demo only · E.V has no app</div>
+                        <div class="phone-content" aria-live="polite">
+                            <div class="phone-panel" id="overview">
+                                <div class="profit">
+                                    Net profit this month
+                                    <strong>£4,015.51</strong>
+                                    <svg viewBox="0 0 240 82" role="img" aria-label="Example profit trend rising over four weeks">
+                                        <defs>
+                                            <linearGradient id="area" x2="0" y2="1">
+                                                <stop stop-color="#cebaff"/>
+                                                <stop offset="1" stop-color="#f8f5ff"/>
+                                            </linearGradient>
+                                        </defs>
+                                        <path d="M0 69 Q18 68 33 50 T68 43 T104 37 T145 30 T187 23 T234 6 V82 H0Z" fill="url(#area)"/>
+                                        <path d="M0 69 Q18 68 33 50 T68 43 T104 37 T145 30 T187 23 T234 6" fill="none" stroke="#7945dc" stroke-width="4"/>
+                                        <circle cx="234" cy="6" r="5" fill="#7945dc"/>
+                                    </svg>
+                                    <div class="weeks"><span>Wk 1</span><span>Wk 2</span><span>Wk 3</span><span>Wk 4</span></div>
+                                </div>
+                                <div class="money"><i>↙</i>Income <b>£4,190.00</b></div>
+                                <div class="money expense"><i>↗</i>Expenses <b>£174.49</b></div>
+                            </div>
+                            <div class="phone-panel" id="activity" hidden>
+                                <h3>Transactions</h3>
+                                <div class="money">Payment received <b>+£1,250.00</b></div>
+                                <div class="money">INV-2026-087 <b>+£840.00</b></div>
+                                <div class="money expense">Office supplies <b>−£45.99</b></div>
+                                <div class="money">Client consulting <b>+£2,100.00</b></div>
+                                <div class="money expense">Utility bill <b>−£128.50</b></div>
+                            </div>
+                            <div class="phone-panel" id="tasks" hidden>
+                                <h3>Monthly checklist</h3>
+                                <output></output>
+                                <label><input type="checkbox" checked><span>Upload receipts</span></label>
+                                <label><input type="checkbox"><span>Match bank payments</span></label>
+                                <label><input type="checkbox"><span>Review unpaid invoices</span></label>
+                                <label><input type="checkbox"><span>Check monthly report</span></label>
+                            </div>
+                            <div class="phone-panel" id="tips" hidden>
+                                <h3>Bookkeeping tips</h3>
+                                <details name="bookkeeping-tips" open>
+                                    <summary>Keep receipts handy</summary>
+                                    Photograph each receipt and name the file with the date and supplier.
+                                </details>
+                                <details name="bookkeeping-tips">
+                                    <summary>Match payments</summary>
+                                    Add the invoice number to payment references so you can find the matching record later.
+                                </details>
+                                <details name="bookkeeping-tips">
+                                    <summary>Review invoices</summary>
+                                    Set aside time each week to check which invoices are still unpaid.
+                                </details>
+                            </div>
+                        </div>
+                        <div class="phone-nav">
+                            <button aria-controls="overview" aria-pressed="true">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-7 9 7v11h-6v-7H9v7H3Z"/></svg>Home
+                            </button>
+                            <button aria-controls="activity" aria-pressed="false">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h17l-5-5M21 16H4l5 5"/></svg>Activity
+                            </button>
+                            <button aria-controls="tasks" aria-pressed="false">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5H4v16h16V5h-4M8 3h8v4H8ZM8 14l3 3 5-6"/></svg>Tasks
+                            </button>
+                            <button aria-controls="tips" aria-pressed="false">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18c0-5-4-4-4-9a7 7 0 0 1 14 0c0 5-4 4-4 9ZM10 21h4"/></svg>Tips
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <span class="coin" aria-hidden="true">£</span>
+                <span class="stars" aria-hidden="true">✦</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="features" id="services">
+        <div class="section-header reveal">
+            <span class="section-badge">Our services</span>
+            <h2>Bookkeeping for UK businesses</h2>
+            <p>Choose the support you need, from everyday bookkeeping to year-end accounts.</p>
+        </div>
+        <div class="features-grid">
+            <article class="feature-card reveal">
+                <div class="service-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v19l-3-2-4 2-4-2-3 2ZM8 8h8M8 12h8M8 16h4"/></svg></div>
+                <h3>VAT returns & compliance</h3>
+                <p>We prepare and submit your VAT returns and check the figures against your records before filing.</p>
+                <span class="feature-tag">Monthly or quarterly</span>
+            </article>
+            <article class="feature-card reveal">
+                <div class="service-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 3 2 5v15q6-2 10 1 4-3 10-1V5q-6-2-10 1v15"/></svg></div>
+                <h3>Sales & purchase ledgers</h3>
+                <p>We match payments to invoices, track overdue balances and keep your supplier records up to date.</p>
+                <span class="feature-tag">Daily updates</span>
+            </article>
+            <article class="feature-card reveal">
+                <div class="service-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h9l5 5v15H5ZM14 2v6h5M9 17v-3m3 3v-6m3 6v-4"/></svg></div>
+                <h3>Financial statements</h3>
+                <p>We prepare your year-end accounts, including profit and loss statements, balance sheets and supporting notes.</p>
+                <span class="feature-tag">Annual accounts</span>
+            </article>
+            <article class="feature-card reveal">
+                <div class="service-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h4m4 0h10M3 12h10m4 0h4M3 18h5m4 0h9M7 6a2 2 0 1 0 4 0 2 2 0 1 0-4 0M13 12a2 2 0 1 0 4 0 2 2 0 1 0-4 0M8 18a2 2 0 1 0 4 0 2 2 0 1 0-4 0"/></svg></div>
+                <h3>Year-end adjustments</h3>
+                <p>We account for depreciation, accruals, prepayments, stock and bad debts so they appear in the right period.</p>
+                <span class="feature-tag">Year-end review</span>
+            </article>
+            <article class="feature-card reveal">
+                <div class="service-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8l10-6 10 6H2Zm3 3v7m5-7v7m4-7v7m5-7v7M2 21h20"/></svg></div>
+                <h3>Bank reconciliation</h3>
+                <p>We compare bank statements with your books and investigate any missing, duplicate or unmatched payments.</p>
+                <span class="feature-tag">Weekly or monthly checks</span>
+            </article>
+            <article class="feature-card reveal">
+                <div class="service-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M7 15l5-6 3 3 6-7m-6 0h6v6"/></svg></div>
+                <h3>Business reporting</h3>
+                <p>We compare actual spending with your budget and forecast cash flow to help you plan ahead.</p>
+                <span class="feature-tag">Monthly reports</span>
+            </article>
+        </div>
+    </section>
+
+    <!-- How We Work -->
+    <section class="how-it-works" id="process">
+        <div class="section-header reveal">
+            <span class="section-badge">How we work</span>
+            <h2>How we look after your books</h2>
+        </div>
+        <div class="steps">
+            <div class="step reveal">
+                <div class="step-number">1</div>
+                <h3>Getting started</h3>
+                <p>We get to know your business, agree what you need and arrange secure access to your records.</p>
+            </div>
+            <div class="step reveal">
+                <div class="step-number">2</div>
+                <h3>Day-to-day bookkeeping</h3>
+                <p>We record transactions, match payments and keep track of invoices and outstanding balances.</p>
+            </div>
+            <div class="step reveal">
+                <div class="step-number">3</div>
+                <h3>Review and reporting</h3>
+                <p>We check the figures, share your reports and talk through any questions you have.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Illustrative report -->
+    <section class="reports" id="clients">
+        <div class="report-layout reveal">
+            <div>
+                <span class="section-badge">Sample report</span>
+                <h2>Where did the money go?</h2>
+                <p>A cash flow report shows what came in and what went out. In this example, the business spent more than it received in March, then finished April with £1,800 to spare.</p>
+                <a class="btn btn-primary" href="#contact">Ask about reporting <span aria-hidden="true">→</span></a>
+            </div>
+            <figure>
+                <figcaption>Monthly cash flow</figcaption>
+                <div class="legend"><span>Money in</span><span>Money out</span></div>
+                <div class="bars" role="img" aria-label="Money in and out in pounds. January 3000 and 2000, February 3800 and 2600, March 2500 and 3100, April 4600 and 2800.">
+                    <div><i style="height:60%"></i><i style="height:40%"></i><span>Jan</span></div>
+                    <div><i style="height:76%"></i><i style="height:52%"></i><span>Feb</span></div>
+                    <div><i style="height:50%"></i><i style="height:62%"></i><span>Mar</span></div>
+                    <div><i style="height:92%"></i><i style="height:56%"></i><span>Apr</span></div>
+                </div>
+                <div class="report-total">April net cash flow <b>+£1,800</b></div>
+            </figure>
+        </div>
+    </section>
+
+    <!-- Packages -->
+    <section class="packages" id="packages">
+        <div class="section-header reveal">
+            <span class="section-badge">Packages</span>
+            <h2>Choose your bookkeeping package</h2>
+        </div>
+        <div class="packages-grid">
+            <article class="package-card reveal">
+                <span class="package-label">Package 01</span>
+                <h3>Sole trader · Yearly</h3>
+                <ul>
+                    <li>Xero subscription</li>
+                    <li>Paper records digitised</li>
+                    <li>Receipt management</li>
+                    <li>Monthly bank reconciliation</li>
+                    <li>Monthly profit tracking</li>
+                    <li>Annual year-end preparation</li>
+                    <li>Annual digital folder</li>
+                </ul>
+                <a class="btn btn-primary" href="mailto:info@evbookkeeping.co.uk?subject=Quote%20request%20-%20Sole%20trader%20-%20Yearly" aria-label="Request a quote for Sole trader · Yearly">Request a quote <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="package-card reveal">
+                <span class="package-label">Package 02</span>
+                <h3>Sole trader · Quarterly</h3>
+                <ul>
+                    <li>Xero subscription</li>
+                    <li>Paper records digitised</li>
+                    <li>Receipt management</li>
+                    <li>Weekly bank reconciliation</li>
+                    <li>Monthly profit tracking</li>
+                    <li>Quarterly preparation for year-end</li>
+                    <li>Quarterly digital folder</li>
+                    <li>Automated credit control</li>
+                </ul>
+                <a class="btn btn-primary" href="mailto:info@evbookkeeping.co.uk?subject=Quote%20request%20-%20Sole%20trader%20-%20Quarterly" aria-label="Request a quote for Sole trader · Quarterly">Request a quote <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="package-card reveal">
+                <span class="package-label">Package 03</span>
+                <h3>Limited company</h3>
+                <ul>
+                    <li>Xero subscription</li>
+                    <li>Paper records digitised</li>
+                    <li>Receipt management</li>
+                    <li>Weekly bank reconciliation</li>
+                    <li>Monthly profit tracking</li>
+                    <li>Annual year-end preparation</li>
+                    <li>Annual digital folder</li>
+                    <li>Automated credit control</li>
+                    <li>Directors’ loan accounts</li>
+                    <li>Dividend tracking</li>
+                    <li>Corporation tax provisioning</li>
+                </ul>
+                <a class="btn btn-primary" href="mailto:info@evbookkeeping.co.uk?subject=Quote%20request%20-%20Limited%20company" aria-label="Request a quote for Limited company">Request a quote <span aria-hidden="true">→</span></a>
+            </article>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="contact" id="contact">
+        <div class="cta-content reveal">
+            <div class="cta-mochi">
+                <div class="cta-mochi-mouth"></div>
+                <div class="cta-mochi-blush left"></div>
+                <div class="cta-mochi-blush right"></div>
+                <div class="cta-mochi-hand"></div>
+            </div>
+            <h2>Let’s talk about your books</h2>
+            <p>Tell us a little about your business and we’ll put together a personalised quote.</p>
+            <div class="contact-links">
+                <a href="mailto:info@evbookkeeping.co.uk" class="contact-link">
+                    <span class="contact-link-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2Zm-2 2 10 7L22 7"/></svg></span>
+                    <div class="contact-link-text">
+                        <div class="contact-link-small">Email us</div>
+                        <div class="contact-link-large">info@evbookkeeping.co.uk</div>
+                    </div>
+                </a>
+                <div class="contact-link phone-unavailable">
+                    <span class="contact-link-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3H4Q2 3 3 8q3 10 13 13 5 1 5-1v-4l-5-2-2 2q-4-2-6-6l2-2Z"/></svg></span>
+                    <div class="contact-link-text">
+                        <div class="contact-link-small">Phone</div>
+                        <div class="contact-link-large">Coming soon</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-wrapper">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo has-img">
+                        <div class="logo-blob"></div>
+                        <img src="Images/Logo.png" alt="EV Logo" class="logo-img">
+                        <span class="logo-text">Bookkeeping Services</span>
+                    </a>
+                    <p>ICB Level 3 qualified bookkeepers providing professional financial services for UK businesses. Ensuring accuracy, compliance, and valuable financial insights.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Explore</h4>
+                    <a href="#services">Services</a>
+                    <a href="#process">How we work</a>
+                    <a href="#clients">Sample report</a>
+                    <a href="#packages">Packages</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Get in touch</h4>
+                    <a href="mailto:info@evbookkeeping.co.uk">info@evbookkeeping.co.uk</a>
+                    <span class="phone-status-note">Phone coming soon</span>
+                    <a href="#">Back to top ↑</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bookkeeping Services. All rights reserved.</p>
+                <p>ICB Registered Practice | Regulated by the Institute of Certified Bookkeepers</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="tooplate-mochi-script.js"></script>
+</body>
+</html>
